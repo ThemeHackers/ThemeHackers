@@ -36,7 +36,7 @@ I've been coding for **6+ years**, focused on **network security & ethical hacki
 
 I built the [**Ju Jingyi Official Chronicle**](https://jujingyi-kikuuu.vercel.app/) and [**`kiku-agent`**](https://www.npmjs.com/package/kiku-agent) — a fan portal, REST API, MCP server, Web Chat, and AI assistant dedicated to Ju Jingyi's biography, dramas, music, endorsements, and career archive.
 
-<img src="https://jujingyi-kikuuu.vercel.app/images/0040jbadgy1id6amcqte3j62c0340qv602.jpg" width="260" alt="鞠婧祎 Ju Jingyi 🌸" />
+<img src="https://emkfjbhdfcnekkqadisc.storage.supabase.co/storage/v1/object/public/kiku-media/images/0040jbadgy1id6amcqte3j62c0340qv602.jpg" width="260" alt="鞠婧祎 Ju Jingyi 🌸" />
 
 Want to explore the full features, CLI, or MCP setup? Check out the links below:
 
